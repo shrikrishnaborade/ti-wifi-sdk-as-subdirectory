@@ -3,7 +3,7 @@ FROM ghcr.io/philips-software/amp-devcontainer-cpp:v6.0.2@sha256:36afaaa5ba4bc4e
 #checkov:skip=CKV_DOCKER_3: this container needs to run as root
 
 ARG DEBIAN_FRONTEND=noninteractive
-ARG TI_CLANG_VERSION=3.2.2.LTS
+ARG TI_CLANG_VERSION=4.0.3.LTS
 
 HEALTHCHECK NONE
 
